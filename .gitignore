@@ -1,0 +1,45 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Terraform downloaded providers and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Keep Terraform dependency lock file
+!**/.terraform.lock.hcl
+
+# AWS credentials and secrets
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+
+# Generated logs
+logs/
+*.log
+
+# Local backup and recovery test files
+backups/
+restore-test/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

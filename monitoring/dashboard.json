@@ -1,0 +1,62 @@
+
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "EC2 CPU Utilization",
+        "view": "timeSeries",
+        "region": "ap-south-1",
+        "period": 300,
+        "metrics": [
+          [
+            "AWS/EC2",
+            "CPUUtilization",
+            "InstanceId",
+            "i-07b713fa3383a2b09"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Linux Memory Utilization",
+        "view": "timeSeries",
+        "region": "ap-south-1",
+        "period": 300,
+        "metrics": [
+          [
+            "InfraSphere",
+            "mem_used_percent",
+            "InstanceId",
+            "i-07b713fa3383a2b09"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Linux Disk Utilization",
+        "view": "timeSeries",
+        "region": "ap-south-1",
+        "period": 300,
+        "metrics": [
+          [
+            "InfraSphere",
+            "disk_used_percent",
+            "InstanceId",
+            "i-07b713fa3383a2b09"
+          ]
+        ]
+      }
+    }
+  ]
+}
