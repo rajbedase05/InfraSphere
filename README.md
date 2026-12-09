@@ -263,6 +263,29 @@ pytest -v
 - Incident exercises documented.
 - 40 automated tests passing.
 
+## Project Screenshots
+
+### AWS Monitoring Dashboard
+![CloudWatch Dashboard](screenshots/cloudwatch-dashboard.jpeg)
+
+### CloudWatch Alarms
+![CloudWatch Alarms](screenshots/cloudwatch-alarms.jpeg)
+
+### EC2 Instance Details
+![EC2 Instance Details](screenshots/ec2-instance-details.jpeg)
+
+### IAM Role Permissions
+![IAM Role Permissions](screenshots/iam-role-permissions.jpeg)
+
+### S3 Automated Backup
+![S3 Backup Objects](screenshots/s3-backup-objects.jpeg)
+
+### Infrastructure Health Report
+![Health Report](screenshots/health-report.jpeg)
+
+### Automated Test Results
+![Pytest Results](screenshots/pytest-results.jpeg)
+
 ## Author
 
 **Rajwardhan Bedase**
