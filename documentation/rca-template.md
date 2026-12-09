@@ -79,3 +79,10 @@ What did the team learn, and what should be improved?
 - Monitoring restored: Yes / No
 - RCA completed by:
 - Review date:
+## 13. Supporting Evidence
+
+- CloudWatch dashboard or alarm screenshot:
+- Relevant application or system logs:
+- Terminal command output:
+- AWS resource references:
+- Related incident report:

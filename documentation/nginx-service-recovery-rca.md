@@ -75,6 +75,8 @@ Results:
 - Review Nginx logs during unexpected failures.
 - Document recovery procedures.
 - Consider automated service recovery where appropriate.
+- Configure monitoring to detect unexpected Nginx service failures.
+- Use CloudWatch alarms or an application-level health check to identify service availability issues.
 
 ## 8. Lessons Learned
 

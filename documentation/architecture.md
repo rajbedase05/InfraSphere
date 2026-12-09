@@ -114,7 +114,7 @@ flowchart TB
 3. EC2 publishes CPU metrics through AWS monitoring.
 4. CloudWatch stores and displays metrics.
 5. CloudWatch alarms monitor configured thresholds.
-6. SNS is configured to deliver alarm notifications.
+6. CloudWatch alarm actions are connected to SNS for email notifications. Direct SNS email delivery was tested successfully.
 
 ### Automated Health Reporting
 1. Windows Task Scheduler starts the Python health report.
