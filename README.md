@@ -203,7 +203,7 @@ InfraSphere/
 ### 1. Clone the repository
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/rajbedase05/InfraSphere.git
 cd InfraSphere
 ```
 
